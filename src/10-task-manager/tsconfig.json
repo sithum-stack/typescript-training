@@ -1,0 +1,7 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "outDir": "../../dist/10-task-manager"
+  },
+  "include": ["./**/*"]
+}
